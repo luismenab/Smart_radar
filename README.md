@@ -1,11 +1,14 @@
 # Projeto Final: Radar de Ré Web com RTOS (FreeRTOS)
-
+'
 Este repositório contém a implementação de um sistema embarcado de tempo real (Radar de Ré) utilizando o microcontrolador **ESP32-S3 (Heltec V3)**. O projeto foi desenvolvido como requisito final da disciplina de Sistemas Operacionais.
 
 O sistema demonstra a aplicação prática de **Multitarefa, IPC, Sincronização e Exclusão Mútua**, integrando sensores físicos a um **Dashboard Web** hospedado no próprio chip.
 
-![Dashboard Preview](utils/Alerta_de_proximidade.jpeg)
-*(Insira um print da tela do celular na pasta images/dashboard.png)*
+<div align="center">
+  <img src="utils/monitoramento_Ativo.jpeg" width="300px" />
+  <img src="utils/Alerta_de_proximidade.jpeg" width="300px" />
+</div>
+
 
 ---
 
@@ -29,8 +32,8 @@ Desenvolver uma aplicação robusta que atenda aos seguintes requisitos de S.O.:
 
 | Componente | Pino Físico (Heltec) | GPIO (Software) | Função |
 | :--- | :--- | :--- | :--- |
-| **HC-SR04 Trig** | Header J3 / Pino 15 | **GPIO 4** | Disparo do Pulso |
-| **HC-SR04 Echo** | Header J3 / Pino 16 | **GPIO 5** | Leitura do Retorno |
+| **HC-SR04 Trig** | Header J3 / Pino 15 | **GPIO 34** | Disparo do Pulso |
+| **HC-SR04 Echo** | Header J3 / Pino 16 | **GPIO 33** | Leitura do Retorno |
 | **LED Alerta** | Onboard (LED_Write) | **GPIO 35** | Atuador de Perigo |
 | **Botão Sistema** | Onboard (PRG) | **GPIO 0** | Interrupção (Ativar/Mudo) |
 
