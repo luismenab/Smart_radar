@@ -1,0 +1,12 @@
+# Ignorar pasta de compilação
+build/
+
+# Ignorar configurações locais do VS Code
+.vscode/
+.devcontainer/
+
+# Ignorar arquivos temporários e backups
+sdkconfig.old
+*.log
+.DS_Store
+dist/
